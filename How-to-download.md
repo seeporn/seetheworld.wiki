@@ -1,1 +1,1 @@
-![As this](howtodownload.png)
+![As this](https://github.com/seeporn/seetheworld/blob/master/howtodownload.png)
